@@ -1,0 +1,11 @@
+Title,Genre,Min_RAM_GB,Min_CPU_Score,Min_GPU_Score,Rec_CPU_Score,Rec_GPU_Score
+Cyberpunk 2077,RPG,12,12000,9000,22000,18000
+Elden Ring,RPG,12,14000,8000,20000,16000
+GTA V,Action,8,5000,3000,8000,6000
+Valorant,Shooter,4,3000,2000,6000,5000
+Minecraft,Sandbox,4,2000,1500,5000,3000
+Red Dead Redemption 2,Action,12,10000,7000,18000,14000
+Call of Duty: Warzone,Shooter,8,11000,8000,19000,15000
+Fortnite,Battle Royale,8,5000,3000,12000,10000
+Alan Wake 2,Horror,16,16000,17000,26000,22000
+Hogwarts Legacy,RPG,16,14000,12000,22000,18000
